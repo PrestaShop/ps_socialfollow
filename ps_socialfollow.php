@@ -48,6 +48,7 @@ class Ps_Socialfollow extends Module implements WidgetInterface
         $this->tab = 'advertising_marketing';
         $this->author = 'PrestaShop';
         $this->version = '3.0.0';
+        $this->module_key = '51c9c5129544720f7663a8fb851270f6';
 
         $this->bootstrap = true;
         parent::__construct();
