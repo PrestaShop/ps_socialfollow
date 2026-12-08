@@ -90,6 +90,7 @@ class Ps_Socialfollow extends Module implements WidgetInterface
             Configuration::deleteByName('BLOCKSOCIAL_LINKEDIN') &&
             Configuration::deleteByName('BLOCKSOCIAL_TIKTOK') &&
             Configuration::deleteByName('BLOCKSOCIAL_DISCORD') &&
+            Configuration::deleteByName('BLOCKSOCIAL_FIELDS_ORDER') &&
             parent::uninstall();
     }
 
