@@ -74,6 +74,7 @@ class Ps_Socialfollow extends Module implements WidgetInterface
             Configuration::updateValue('BLOCKSOCIAL_LINKEDIN', '') &&
             Configuration::updateValue('BLOCKSOCIAL_TIKTOK', '') &&
             Configuration::updateValue('BLOCKSOCIAL_DISCORD', '') &&
+            Configuration::updateValue('BLOCKSOCIAL_FIELDS_ORDER', '') &&
             $this->registerHook('actionFrontControllerSetMedia') &&
             $this->registerHook('displayFooter');
     }
@@ -90,6 +91,7 @@ class Ps_Socialfollow extends Module implements WidgetInterface
             Configuration::deleteByName('BLOCKSOCIAL_LINKEDIN') &&
             Configuration::deleteByName('BLOCKSOCIAL_TIKTOK') &&
             Configuration::deleteByName('BLOCKSOCIAL_DISCORD') &&
+            Configuration::deleteByName('BLOCKSOCIAL_FIELDS_ORDER') &&
             parent::uninstall();
     }
 

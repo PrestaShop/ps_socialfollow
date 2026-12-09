@@ -1,5 +1,7 @@
 #content .form-wrapper > .form-group {
   position: relative;
+  /* Room for the drag handle, so it never covers the language button */
+  padding-right: 40px;
 }
 
 #content .form-wrapper .drag-handle {
